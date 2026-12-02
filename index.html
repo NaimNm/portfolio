@@ -1,977 +1,374 @@
 <!DOCTYPE html>
-<!--
-  Bonjour. Si vous lisez ceci, c'est que vous avez ouvert le code source.
-  Vous êtes probablement développeur, recruteur tech, ou simplement curieux.
-  Dans tous les cas : merci pour l'attention.
-  — Naim
--->
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Naim NOOR — Alternance Supply Chain Paris | Master 2 ESCE</title>
-  <meta name="description" content="Étudiant Master 2 PGE ESCE spécialisation Supply Chain. À la recherche d'une alternance de 12 mois en Île-de-France à partir d'août 2026. Maîtrise SAP, Power BI, Excel avancé." />
-  <meta name="author" content="Naim NOOR" />
-  <meta name="keywords" content="alternance supply chain, alternance Paris, Master Supply Chain, ESCE, Naim Noor, alternance août 2026, achats logistique" />
-
-  <meta property="og:title" content="Naim NOOR — Alternance Supply Chain | Août 2026" />
-  <meta property="og:description" content="Master 2 ESCE Supply Chain. Disponible en alternance 12 mois IDF à partir d'août 2026." />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="fr_FR" />
-  <meta property="og:image" content="assets/naim.jpg" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Naim NOOR — Alternance Supply Chain" />
-  <meta name="twitter:description" content="M2 ESCE en recherche d'alternance Supply Chain — août 2026, IDF." />
-
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230A1628'/%3E%3Ctext x='50' y='62' font-family='Georgia,serif' font-size='44' fill='%23F8F7F4' text-anchor='middle' font-style='italic'%3ENN%3C/text%3E%3Ccircle cx='78' cy='70' r='4' fill='%232563EB'/%3E%3C/svg%3E" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Naim NOOR",
-    "jobTitle": "Étudiant Master 2 Supply Chain",
-    "alumniOf": { "@type": "EducationalOrganization", "name": "ESCE International Business School" },
-    "knowsAbout": ["Supply Chain", "Logistics", "Procurement", "RSE", "SAP", "Power BI"],
-    "email": "naimnm10@gmail.com",
-    "telephone": "+33614507566",
-    "address": { "@type": "PostalAddress", "addressLocality": "Paris", "addressRegion": "Île-de-France", "addressCountry": "FR" }
-  }
-  </script>
-
-<style>
-/* ============================================
-   NAIM NOOR — PORTFOLIO
-   Design system & global styles
-   ============================================ */
-
-:root {
-  --navy: #0A1628;
-  --navy-soft: #162947;
-  --navy-deep: #050D1A;
-  --royal: #2563EB;
-  --royal-light: #3B82F6;
-  --royal-dim: #1D4ED8;
-  --blue-pale: #EFF6FF;
-  --blue-soft: #DBEAFE;
-  --blue-mid: #BFDBFE;
-  --cream: #F8F7F4;
-  --cream-warm: #F4F1EB;
-  --slate: #475569;
-  --slate-dark: #1E293B;
-  --slate-light: #94A3B8;
-  --border: #E2E8F0;
-  --border-dark: #1E2D44;
-
-  --font-display: 'Instrument Serif', 'Georgia', serif;
-  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
-
-  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem;
-  --space-4: 1rem; --space-6: 1.5rem; --space-8: 2rem;
-  --space-12: 3rem; --space-16: 4rem; --space-20: 5rem;
-  --space-24: 6rem; --space-32: 8rem;
-
-  --container-max: 1200px;
-  --content-max: 720px;
-  --reading-max: 680px;
-
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
-  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-}
-
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 80px; }
-
-body {
-  font-family: var(--font-body);
-  font-size: 17px;
-  line-height: 1.6;
-  color: var(--slate-dark);
-  background: var(--cream);
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
-}
-
-img, svg { display: block; max-width: 100%; height: auto; }
-a { color: inherit; text-decoration: none; }
-button { font: inherit; cursor: pointer; background: none; border: none; color: inherit; }
-::selection { background: var(--royal); color: var(--cream); }
-
-.skip-link {
-  position: absolute; top: -100px; left: 16px;
-  background: var(--navy); color: var(--cream);
-  padding: 12px 20px; border-radius: 4px; z-index: 1000;
-  font-weight: 500; transition: top 0.2s;
-}
-.skip-link:focus { top: 16px; }
-
-:focus-visible { outline: 2px solid var(--royal); outline-offset: 3px; border-radius: 2px; }
-
-.eyebrow {
-  display: inline-flex; align-items: center; gap: 12px;
-  font-family: var(--font-body); font-size: 12px; font-weight: 600;
-  letter-spacing: 0.18em; text-transform: uppercase; color: var(--royal);
-}
-.eyebrow::before {
-  content: ""; width: 32px; height: 1px; background: var(--royal);
-  display: inline-block; transform-origin: left;
-  transform: scaleX(0); animation: line-grow 0.8s var(--ease-out) 0.2s forwards;
-}
-@keyframes line-grow { to { transform: scaleX(1); } }
-
-.container { width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 24px; }
-@media (min-width: 768px) { .container { padding: 0 40px; } }
-@media (min-width: 1024px) { .container { padding: 0 56px; } }
-
-/* NAVBAR */
-.navbar {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-  height: 72px; display: flex; align-items: center;
-  transition: background 0.3s, backdrop-filter 0.3s, border-color 0.3s;
-  border-bottom: 1px solid transparent;
-}
-.navbar.scrolled { background: rgba(248,247,244,0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom-color: var(--border); }
-.navbar.dark { color: var(--cream); }
-.navbar.dark .logo, .navbar.dark .nav-links a { color: var(--cream); }
-.navbar.dark .nav-cta { border-color: rgba(248,247,244,0.4); color: var(--cream); }
-.navbar.dark .nav-cta:hover { background: var(--cream); color: var(--navy); border-color: var(--cream); }
-.navbar.dark.scrolled { background: rgba(10,22,40,0.85); border-bottom-color: var(--border-dark); color: var(--cream); }
-.navbar:not(.dark) .logo, .navbar:not(.dark) .nav-links a { color: var(--navy); }
-.navbar .container { display: flex; align-items: center; justify-content: space-between; width: 100%; }
-
-.logo { font-family: var(--font-display); font-size: 22px; font-weight: 400; letter-spacing: 0.02em; display: inline-flex; align-items: baseline; gap: 2px; }
-.logo .dot { display: inline-block; width: 6px; height: 6px; background: var(--royal); border-radius: 50%; margin-left: 4px; transform: translateY(-2px); }
-
-.nav-links { display: none; gap: 36px; list-style: none; align-items: center; }
-@media (min-width: 900px) { .nav-links { display: flex; } }
-.nav-links a { font-size: 14px; font-weight: 500; position: relative; padding: 4px 0; transition: color 0.2s; }
-.nav-links a::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 0; height: 1px; background: var(--royal); transition: width 0.3s var(--ease-out); }
-.nav-links a:hover::after { width: 100%; }
-.nav-links a:hover { color: var(--royal); }
-
-.nav-cta { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border: 1px solid var(--royal); color: var(--royal); border-radius: 100px; font-size: 13px; font-weight: 500; transition: all 0.2s var(--ease-out); }
-.nav-cta:hover { background: var(--royal); color: var(--cream); transform: translateY(-1px); }
-.nav-cta svg { width: 14px; height: 14px; }
-
-.burger { display: flex; flex-direction: column; gap: 5px; padding: 8px; }
-@media (min-width: 900px) { .burger { display: none; } }
-.burger span { width: 22px; height: 1.5px; background: currentColor; transition: transform 0.3s, opacity 0.3s; }
-.burger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
-.burger.open span:nth-child(2) { opacity: 0; }
-.burger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
-
-.mobile-menu { position: fixed; top: 72px; left: 0; right: 0; background: var(--cream); border-top: 1px solid var(--border); padding: 32px 24px 40px; transform: translateY(-110%); transition: transform 0.4s var(--ease-out); z-index: 99; }
-.mobile-menu.open { transform: translateY(0); }
-.mobile-menu ul { list-style: none; display: flex; flex-direction: column; gap: 20px; }
-.mobile-menu a { font-family: var(--font-display); font-size: 28px; color: var(--navy); }
-
-/* HERO */
-.hero { min-height: 100vh; background: var(--navy); color: var(--cream); display: flex; align-items: center; position: relative; overflow: hidden; padding: 120px 0 80px; }
-.hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 800px 600px at 80% 20%, rgba(37,99,235,0.18), transparent 60%), radial-gradient(ellipse 600px 400px at 10% 90%, rgba(37,99,235,0.1), transparent 60%); pointer-events: none; }
-.hero::after { content: ""; position: absolute; inset: 0; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.85' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); opacity: 0.5; pointer-events: none; mix-blend-mode: overlay; }
-.hero .container { position: relative; z-index: 1; }
-
-.hero-grid { display: grid; grid-template-columns: 1fr; gap: 60px; align-items: center; }
-@media (min-width: 900px) { .hero-grid { grid-template-columns: 1.2fr 1fr; gap: 80px; } }
-
-.hero-text > * { opacity: 0; transform: translateY(20px); animation: rise 0.9s var(--ease-out) forwards; }
-.hero-text .eyebrow { animation-delay: 0.1s; }
-.hero-text .hero-title { animation-delay: 0.25s; }
-.hero-text .hero-tagline { animation-delay: 0.4s; }
-.hero-text .hero-quote { animation-delay: 0.55s; }
-.hero-text .hero-ctas { animation-delay: 0.7s; }
-.hero-text .hero-meta { animation-delay: 0.85s; }
-@keyframes rise { to { opacity: 1; transform: translateY(0); } }
-
-.hero-title { font-family: var(--font-display); font-size: clamp(56px,11vw,128px); font-weight: 400; line-height: 0.95; letter-spacing: -0.025em; margin-top: 28px; color: var(--cream); }
-.hero-title .first { display: block; }
-.hero-title .last { display: block; font-style: italic; color: var(--blue-mid); }
-.hero-tagline { font-size: 19px; line-height: 1.55; color: var(--blue-soft); max-width: 540px; margin-top: 32px; font-weight: 400; }
-.hero-tagline strong { color: var(--cream); font-weight: 500; }
-.hero-quote { margin-top: 36px; padding-left: 20px; border-left: 2px solid var(--royal); font-family: var(--font-display); font-style: italic; font-size: 22px; color: var(--blue-mid); line-height: 1.4; max-width: 480px; }
-
-.hero-ctas { margin-top: 44px; display: flex; flex-wrap: wrap; gap: 14px; }
-
-.btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 26px; border-radius: 100px; font-size: 14px; font-weight: 500; letter-spacing: 0.01em; transition: all 0.25s var(--ease-out); border: 1px solid transparent; cursor: pointer; }
-.btn-primary { background: var(--royal); color: var(--cream); }
-.btn-primary:hover { background: var(--royal-light); transform: translateY(-2px); box-shadow: 0 12px 24px -8px rgba(37,99,235,0.5); }
-.btn-secondary { background: transparent; color: var(--cream); border-color: rgba(248,247,244,0.25); }
-.btn-secondary:hover { border-color: var(--cream); background: rgba(248,247,244,0.05); transform: translateY(-2px); }
-.btn-light { background: var(--navy); color: var(--cream); }
-.btn-light:hover { background: var(--navy-soft); transform: translateY(-2px); box-shadow: 0 12px 24px -8px rgba(10,22,40,0.3); }
-.btn-outline { background: transparent; color: var(--navy); border-color: var(--navy); }
-.btn-outline:hover { background: var(--navy); color: var(--cream); transform: translateY(-2px); }
-.btn svg { width: 16px; height: 16px; transition: transform 0.25s; }
-.btn:hover svg.arrow { transform: translateX(3px); }
-
-.hero-meta { margin-top: 56px; display: flex; flex-wrap: wrap; gap: 32px; padding-top: 28px; border-top: 1px solid rgba(248,247,244,0.12); }
-.hero-meta-item { font-size: 13px; color: var(--blue-soft); display: flex; align-items: center; gap: 8px; }
-.hero-meta-item span { color: var(--cream); font-weight: 500; }
-.hero-meta-item svg { width: 14px; height: 14px; color: var(--royal-light); }
-
-.hero-portrait { position: relative; opacity: 0; animation: rise 1.1s var(--ease-out) 0.4s forwards; }
-.hero-portrait::before { content: ""; position: absolute; inset: -16px; border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; }
-.hero-portrait::after { content: ""; position: absolute; top: -16px; left: -16px; width: 64px; height: 64px; border-top: 1px solid var(--royal); border-left: 1px solid var(--royal); }
-.hero-portrait img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 4px; filter: contrast(1.02) saturate(0.95); position: relative; z-index: 1; }
-.hero-portrait .badge { position: absolute; bottom: -16px; right: -16px; background: var(--cream); color: var(--navy); padding: 14px 20px; border-radius: 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; z-index: 2; box-shadow: 0 20px 40px -10px rgba(0,0,0,0.3); }
-.hero-portrait .badge-label { display: block; color: var(--royal); font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 4px; }
-
-.scroll-cue { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--blue-soft); opacity: 0; animation: rise 1s var(--ease-out) 1.2s forwards; display: flex; flex-direction: column; align-items: center; gap: 12px; }
-.scroll-cue::after { content: ""; width: 1px; height: 32px; background: var(--blue-mid); animation: scroll-pulse 2s ease-in-out infinite; }
-@keyframes scroll-pulse { 0%,100% { transform: scaleY(1); opacity: 0.4; } 50% { transform: scaleY(0.4); opacity: 1; } }
-
-/* SECTIONS */
-.section { padding: 96px 0; position: relative; }
-@media (min-width: 768px) { .section { padding: 128px 0; } }
-.section-dark { background: var(--navy); color: var(--cream); }
-.section-cream { background: var(--cream); }
-.section-warm { background: var(--cream-warm); }
-.section-header { margin-bottom: 64px; }
-.section-title { font-family: var(--font-display); font-size: clamp(40px,6vw,68px); font-weight: 400; line-height: 1.05; letter-spacing: -0.02em; margin-top: 20px; color: var(--navy); }
-.section-dark .section-title { color: var(--cream); }
-.section-subtitle { font-size: 18px; color: var(--slate); max-width: 540px; margin-top: 20px; line-height: 1.55; }
-.section-dark .section-subtitle { color: var(--blue-soft); }
-.section-title em { font-style: italic; color: var(--royal); }
-.section-dark .section-title em { color: var(--blue-mid); }
-
-/* ABOUT */
-.about-grid { display: grid; grid-template-columns: 1fr; gap: 48px; }
-@media (min-width: 900px) { .about-grid { grid-template-columns: 1fr 1fr; gap: 96px; } }
-.about-text p { font-size: 18px; line-height: 1.7; margin-bottom: 24px; color: var(--slate-dark); }
-.about-text p:first-child::first-letter { font-family: var(--font-display); font-size: 56px; float: left; line-height: 0.9; margin: 6px 12px 0 0; color: var(--navy); font-weight: 400; }
-.about-text p:last-child { margin-bottom: 0; }
-.about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; align-self: start; position: sticky; top: 100px; }
-.stat-card { padding: 32px 28px; background: var(--cream); border: 1px solid var(--border); position: relative; }
-.stat-card:nth-child(1) { border-radius: 4px 0 0 0; }
-.stat-card:nth-child(2) { border-radius: 0 4px 0 0; border-left: none; }
-.stat-card:nth-child(3) { border-radius: 0 0 0 4px; border-top: none; }
-.stat-card:nth-child(4) { border-radius: 0 0 4px 0; border-top: none; border-left: none; }
-.stat-value { font-family: var(--font-display); font-size: 48px; line-height: 1; color: var(--navy); font-weight: 400; letter-spacing: -0.02em; }
-.stat-value sup { font-size: 24px; vertical-align: super; color: var(--royal); }
-.stat-label { font-size: 13px; color: var(--slate); margin-top: 12px; line-height: 1.4; }
-
-/* TIMELINE */
-.timeline { position: relative; max-width: 880px; margin: 0 auto; padding-left: 32px; }
-.timeline::before { content: ""; position: absolute; left: 8px; top: 12px; bottom: 12px; width: 1px; background: var(--border); }
-.timeline-item { position: relative; padding-bottom: 56px; }
-.timeline-item:last-child { padding-bottom: 0; }
-.timeline-dot { position: absolute; left: -32px; top: 4px; width: 17px; height: 17px; border-radius: 50%; background: var(--cream); border: 2px solid var(--royal); z-index: 1; }
-.timeline-dot::after { content: ""; position: absolute; inset: 4px; border-radius: 50%; background: var(--royal); transform: scale(0); transition: transform 0.3s var(--ease-spring); }
-.timeline-item.in-view .timeline-dot::after { transform: scale(1); }
-.timeline-date { font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--royal); margin-bottom: 8px; }
-.timeline-title { font-family: var(--font-display); font-size: 28px; font-weight: 400; line-height: 1.2; letter-spacing: -0.01em; color: var(--navy); margin-bottom: 4px; }
-.timeline-org { font-size: 15px; color: var(--slate); font-style: italic; margin-bottom: 16px; }
-.timeline-desc { font-size: 16px; line-height: 1.65; color: var(--slate-dark); }
-.timeline-desc strong { color: var(--navy); font-weight: 600; }
-.timeline-list { list-style: none; margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
-.timeline-list li { font-size: 15px; line-height: 1.6; color: var(--slate-dark); padding-left: 22px; position: relative; }
-.timeline-list li::before { content: ""; position: absolute; left: 0; top: 11px; width: 12px; height: 1px; background: var(--royal); }
-.timeline-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
-.tag { display: inline-flex; align-items: center; padding: 5px 12px; font-size: 12px; font-weight: 500; border-radius: 100px; background: var(--blue-pale); color: var(--royal-dim); letter-spacing: 0.01em; }
-.section-dark .tag { background: rgba(37,99,235,0.15); color: var(--blue-mid); }
-
-/* SKILLS */
-.skills-grid { display: grid; grid-template-columns: 1fr; gap: 1px; background: var(--border-dark); border-radius: 4px; overflow: hidden; }
-@media (min-width: 768px) { .skills-grid { grid-template-columns: repeat(3,1fr); } }
-.skill-category { background: var(--navy); padding: 40px 32px 44px; position: relative; transition: background 0.3s; }
-.skill-category:hover { background: var(--navy-soft); }
-.skill-category-num { font-family: var(--font-display); font-size: 14px; color: var(--royal-light); margin-bottom: 12px; }
-.skill-category-title { font-family: var(--font-display); font-size: 24px; font-weight: 400; color: var(--cream); margin-bottom: 24px; line-height: 1.2; }
-.skill-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
-.skill-list li { font-size: 15px; color: var(--blue-soft); display: flex; align-items: center; gap: 10px; line-height: 1.4; }
-.skill-list li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--royal-light); flex-shrink: 0; }
-.languages { margin-top: 64px; padding-top: 40px; border-top: 1px solid var(--border-dark); display: flex; flex-wrap: wrap; gap: 32px; justify-content: center; }
-.language { display: flex; align-items: center; gap: 12px; font-size: 14px; }
-.language-code { font-family: var(--font-display); font-size: 22px; color: var(--cream); letter-spacing: 0.04em; }
-.language-meta { color: var(--blue-soft); font-size: 13px; border-left: 1px solid var(--border-dark); padding-left: 12px; }
-.language-meta strong { color: var(--cream); font-weight: 600; }
-
-/* PROJECTS */
-.projects-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
-@media (min-width: 768px) { .projects-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
-.project-card { background: var(--cream); border: 1px solid var(--border); border-radius: 6px; padding: 36px 32px; transition: transform 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out), border-color 0.3s; display: flex; flex-direction: column; position: relative; overflow: hidden; }
-.project-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--royal); transform: scaleX(0); transform-origin: left; transition: transform 0.5s var(--ease-out); }
-.project-card:hover { transform: translateY(-4px); box-shadow: 0 28px 56px -16px rgba(10,22,40,0.18); border-color: var(--blue-mid); }
-.project-card:hover::before { transform: scaleX(1); }
-.project-tag { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--royal); margin-bottom: 16px; }
-.project-title { font-family: var(--font-display); font-size: 28px; line-height: 1.15; letter-spacing: -0.01em; color: var(--navy); margin-bottom: 16px; font-weight: 400; }
-.project-desc { font-size: 15px; line-height: 1.65; color: var(--slate-dark); margin-bottom: 24px; flex-grow: 1; }
-.project-stats { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 28px; padding: 16px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-.project-stats li { font-size: 14px; color: var(--slate); display: flex; align-items: baseline; gap: 12px; }
-.project-stats li strong { font-family: var(--font-display); font-size: 22px; color: var(--navy); font-weight: 400; min-width: 80px; }
-.project-link { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--royal); align-self: flex-start; transition: gap 0.25s; }
-.project-link:hover { gap: 12px; }
-.project-link svg { width: 16px; height: 16px; }
-
-/* QUOTE */
-.quote-block { max-width: 800px; margin: 0 auto; text-align: center; position: relative; padding: 0 24px; }
-.quote-mark { font-family: var(--font-display); font-size: 140px; line-height: 0.7; color: var(--royal); opacity: 0.15; margin-bottom: -40px; user-select: none; }
-.quote-text { font-family: var(--font-display); font-size: clamp(22px,3vw,30px); line-height: 1.45; color: var(--navy); font-style: italic; margin-bottom: 40px; letter-spacing: -0.005em; }
-.quote-author { display: flex; align-items: center; flex-direction: column; gap: 4px; }
-.quote-author-name { font-size: 15px; font-weight: 600; color: var(--navy); letter-spacing: 0.02em; }
-.quote-author-role { font-size: 13px; color: var(--slate); font-style: italic; }
-.quote-cta { margin-top: 32px; font-size: 13px; color: var(--royal); display: inline-flex; align-items: center; gap: 6px; border-bottom: 1px solid currentColor; padding-bottom: 2px; transition: gap 0.25s; }
-.quote-cta:hover { gap: 10px; }
-.quote-cta svg { width: 12px; height: 12px; }
-
-/* EDUCATION */
-.edu-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
-@media (min-width: 768px) { .edu-grid { grid-template-columns: 1.5fr 1fr; gap: 32px; } }
-.edu-card { background: rgba(248,247,244,0.04); border: 1px solid var(--border-dark); border-radius: 6px; padding: 36px 32px; position: relative; }
-.edu-status { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--royal-light); margin-bottom: 20px; }
-.edu-status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--royal-light); animation: blink 2s ease-in-out infinite; }
-.edu-status.done::before { animation: none; background: var(--blue-mid); }
-@keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
-.edu-period { font-size: 14px; color: var(--blue-soft); margin-bottom: 8px; }
-.edu-degree { font-family: var(--font-display); font-size: 24px; font-weight: 400; line-height: 1.2; color: var(--cream); margin-bottom: 4px; }
-.edu-school { font-size: 15px; color: var(--blue-mid); font-style: italic; margin-bottom: 20px; }
-.edu-modules { font-size: 14px; color: var(--blue-soft); line-height: 1.6; }
-.edu-modules strong { color: var(--cream); font-weight: 500; }
-.engagements { margin-top: 64px; padding-top: 48px; border-top: 1px solid var(--border-dark); }
-.engagements-title { font-family: var(--font-body); font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--royal-light); margin-bottom: 28px; }
-.engagements-list { list-style: none; display: grid; grid-template-columns: 1fr; gap: 24px; }
-@media (min-width: 768px) { .engagements-list { grid-template-columns: repeat(3,1fr); } }
-.engagement-item { font-size: 14px; color: var(--blue-soft); line-height: 1.6; padding-left: 20px; border-left: 2px solid var(--royal); }
-.engagement-item strong { color: var(--cream); font-weight: 600; display: block; margin-bottom: 4px; }
-
-/* CONTACT */
-.contact { text-align: center; max-width: 720px; margin: 0 auto; }
-.contact-channels { display: grid; grid-template-columns: 1fr; gap: 16px; margin: 56px 0 48px; }
-@media (min-width: 600px) { .contact-channels { grid-template-columns: repeat(3,1fr); } }
-.contact-channel { background: var(--cream); border: 1px solid var(--border); border-radius: 6px; padding: 28px 20px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; transition: all 0.3s var(--ease-out); }
-.contact-channel:hover { background: var(--navy); color: var(--cream); border-color: var(--navy); transform: translateY(-3px); box-shadow: 0 20px 40px -12px rgba(10,22,40,0.25); }
-.contact-channel svg { width: 22px; height: 22px; color: var(--royal); transition: color 0.3s; }
-.contact-channel:hover svg { color: var(--blue-mid); }
-.contact-channel-label { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--slate); transition: color 0.3s; }
-.contact-channel:hover .contact-channel-label { color: var(--blue-mid); }
-.contact-channel-value { font-size: 14px; font-weight: 500; color: var(--navy); word-break: break-word; transition: color 0.3s; }
-.contact-channel:hover .contact-channel-value { color: var(--cream); }
-
-/* FOOTER */
-.footer { background: var(--navy-deep); color: var(--blue-soft); padding: 64px 0 40px; border-top: 1px solid var(--border-dark); }
-.footer-grid { display: grid; grid-template-columns: 1fr; gap: 32px; margin-bottom: 48px; }
-@media (min-width: 768px) { .footer-grid { grid-template-columns: 2fr 1fr 1fr; gap: 64px; } }
-.footer-brand .logo { color: var(--cream); }
-.footer-tagline { margin-top: 16px; font-family: var(--font-display); font-style: italic; color: var(--blue-mid); font-size: 18px; line-height: 1.4; max-width: 320px; }
-.footer-col-title { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--royal-light); margin-bottom: 20px; }
-.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-.footer-col a { font-size: 14px; color: var(--blue-soft); transition: color 0.2s; }
-.footer-col a:hover { color: var(--cream); }
-.footer-bottom { padding-top: 28px; border-top: 1px solid var(--border-dark); display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; font-size: 12px; color: var(--slate-light); }
-.footer-bottom a { color: var(--blue-soft); transition: color 0.2s; }
-.footer-bottom a:hover { color: var(--cream); }
-
-/* SCROLL REVEAL */
-.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out); }
-.reveal.in-view { opacity: 1; transform: translateY(0); }
-.reveal-stagger > * { opacity: 0; transform: translateY(24px); transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out); }
-.reveal-stagger.in-view > *:nth-child(1) { transition-delay: 0s; }
-.reveal-stagger.in-view > *:nth-child(2) { transition-delay: 0.08s; }
-.reveal-stagger.in-view > *:nth-child(3) { transition-delay: 0.16s; }
-.reveal-stagger.in-view > *:nth-child(4) { transition-delay: 0.24s; }
-.reveal-stagger.in-view > *:nth-child(5) { transition-delay: 0.32s; }
-.reveal-stagger.in-view > *:nth-child(6) { transition-delay: 0.40s; }
-.reveal-stagger.in-view > * { opacity: 1; transform: translateY(0); }
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
-  .reveal, .reveal-stagger > * { opacity: 1; transform: none; }
-}
-
-@media (max-width: 600px) {
-  .section { padding: 72px 0; }
-  .hero { padding: 100px 0 60px; }
-  .hero-portrait .badge { right: 8px; bottom: -12px; padding: 10px 14px; font-size: 11px; }
-  .timeline { padding-left: 28px; }
-  .timeline-dot { left: -28px; }
-  .timeline-title { font-size: 24px; }
-  .stat-value { font-size: 36px; }
-  .quote-text { font-size: 20px; }
-}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naim Noor | Stage de fin d'études Supply Chain, 2027</title>
+<meta name="description" content="Naim Noor, étudiant en Master 2 Supply Chain à l'ESCE. Recherche un stage de fin d'études de 6 mois en planification ou en approvisionnement, début entre janvier et mars 2027, à Paris.">
+<meta property="og:title" content="Naim Noor | Stage de fin d'études Supply Chain">
+<meta property="og:description" content="Master 2 Supply Chain à l'ESCE. Stage de 6 mois en planification ou approvisionnement, début entre janvier et mars 2027.">
+<meta property="og:image" content="assets/naim.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#13213c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2313213c'/%3E%3Cpath d='M6 22 L12 14 L17 18 L26 8' stroke='%23f2bf2c' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="fr" href="./">
+<link rel="alternate" hreflang="en" href="en/">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Naim Noor","jobTitle":"Étudiant en Master 2 Supply Chain","alumniOf":"ESCE International Business School","email":"mailto:naimnm10@gmail.com","sameAs":["https://www.linkedin.com/in/na%C3%AFm-noor-m-455414230/"]}</script>
 </head>
-
 <body>
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#contenu">Aller au contenu</a>
 
-  <a href="#main" class="skip-link">Aller au contenu principal</a>
-
-  <header class="navbar dark" role="banner">
-    <div class="container">
-      <a href="#main" class="logo" aria-label="Naim NOOR — Accueil">
-        Naim Noor<span class="dot" aria-hidden="true"></span>
-      </a>
-      <nav aria-label="Navigation principale">
-        <ul class="nav-links">
-          <li><a href="#a-propos">À propos</a></li>
-          <li><a href="#parcours">Parcours</a></li>
-          <li><a href="#projets">Projets</a></li>
-          <li><a href="#formation">Formation</a></li>
-          <li><a href="#competences">Compétences</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <a href="assets/cv-naim-noor.pdf" download="CV-Naim-Noor.pdf" target="_blank" rel="noopener" class="nav-cta" aria-label="Télécharger le CV">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-          <polyline points="7 10 12 15 17 10"/>
-          <line x1="12" y1="15" x2="12" y2="3"/>
-        </svg>
-        CV
-      </a>
-      <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <div class="mobile-menu" id="mobile-menu">
-    <ul>
-      <li><a href="#a-propos">À propos</a></li>
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="nav__name" href="#haut">Naim Noor</a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="bar1" d="M4 7h16"/><path class="bar2" d="M4 12h16"/><path class="bar3" d="M4 17h16"/></svg>
+    </button>
+    <ul class="nav__links" id="navLinks">
       <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#experience">Expérience</a></li>
       <li><a href="#projets">Projets</a></li>
       <li><a href="#formation">Formation</a></li>
       <li><a href="#competences">Compétences</a></li>
       <li><a href="#contact">Contact</a></li>
-      <li><a href="assets/cv-naim-noor.pdf" download="CV-Naim-Noor.pdf" target="_blank" rel="noopener">Télécharger le CV →</a></li>
+      <li><a class="nav__lang" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a></li>
+      <li><a class="nav__cv" href="assets/cv-naim-noor.pdf" download="CV Naim NOOR - Stage Supply Chain.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>CV en PDF</a></li>
     </ul>
   </div>
+</header>
 
-  <main id="main">
+<main id="contenu">
+<section class="hero" id="haut">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="hero__status"><span class="pulse" aria-hidden="true"></span>Stage de 6 mois, début entre janvier et mars 2027</p>
+      <h1 class="hero__name"><span class="hero__word"><span>Naim</span></span><span class="hero__word"><span>Noor</span></span></h1>
+      <p class="hero__lead">Étudiant en Master 2 Supply Chain à l'ESCE, je cherche un stage de fin d'études en planification ou en approvisionnement, à Paris.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="assets/cv-naim-noor.pdf" download="CV Naim NOOR - Stage Supply Chain.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Télécharger mon CV</a>
+        <a class="btn btn--ghost" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Me contacter</a>
+      </div>
+      <a class="hero__more" href="#projets">Voir mon projet sur la supply chain de Carrefour <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
 
-    <!-- HERO -->
-    <section class="hero" data-nav-dark>
-      <div class="container">
-        <div class="hero-grid">
-          <div class="hero-text">
-            <p class="eyebrow"><span>Master 2 Supply Chain — ESCE Paris</span></p>
-            <h1 class="hero-title">
-              <span class="first">Naim</span>
-              <span class="last">Noor.</span>
-            </h1>
-            <p class="hero-tagline">
-              Cherche une alternance Supply Chain. 12 mois, à partir d'août 2026, quelque part en Île-de-France. Rythme 3 semaines entreprise, 1 semaine ESCE.
-            </p>
-            <p class="hero-quote">« Comprendre les flux pour anticiper les enjeux. »</p>
-            <div class="hero-ctas">
-              <a href="#projets" class="btn btn-primary">
-                Voir mes projets
-                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <line x1="5" y1="12" x2="19" y2="12"/>
-                  <polyline points="12 5 19 12 12 19"/>
-                </svg>
-              </a>
-              <a href="assets/cv-naim-noor.pdf" download="CV-Naim-Noor.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                Télécharger mon CV
-              </a>
-            </div>
-            <div class="hero-meta">
-              <div class="hero-meta-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                Localisation : <span>Paris 13ᵉ</span>
-              </div>
-              <div class="hero-meta-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                Disponibilité : <span>août 2026</span>
-              </div>
-              <div class="hero-meta-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                Engagement : <span>12 mois</span>
-              </div>
-            </div>
-          </div>
-          <div class="hero-portrait">
-            <img src="assets/naim.jpg" alt="Naim NOOR, étudiant Master 2 Supply Chain à l'ESCE" width="540" height="540" loading="eager" />
-            <div class="badge">
-              <span class="badge-label">Spécialisation</span>
-              Supply Chain &amp; RSE
-            </div>
-          </div>
+    <figure class="stock" id="stock">
+      <div class="stock__head">
+        <p class="stock__title">Stock d'une référence sur 12 semaines</p>
+        <div class="seg" role="group" aria-label="Scénario affiché">
+          <button type="button" class="seg__btn is-on" data-mode="A" aria-pressed="true">Avec réassorts</button>
+          <button type="button" class="seg__btn" data-mode="B" aria-pressed="false">Sans réassort</button>
         </div>
       </div>
-      <p class="scroll-cue" aria-hidden="true">Faire défiler</p>
-    </section>
-
-
-    <!-- À PROPOS -->
-    <section class="section section-cream" id="a-propos">
-      <div class="container">
-        <header class="section-header reveal">
-          <p class="eyebrow">À propos</p>
-          <h2 class="section-title">Profil &amp; <em>ambition</em>.</h2>
-          <p class="section-subtitle">Mon profil en quelques lignes.</p>
-        </header>
-        <div class="about-grid">
-          <div class="about-text reveal">
-            <p>Étudiant en cinquième année à l'ESCE Business School, je me spécialise depuis deux ans en Supply Chain et stratégie achats. Mon parcours combine une formation business généraliste, un semestre international au Campus OMNES de Londres, et cinq mois opérationnels en achats et logistique internationale chez ATLAS Réunion.</p>
-            <p>Ce que je cherche en alternance : un environnement structuré où contribuer à des projets concrets — pilotage de la donnée fournisseur, optimisation des flux, reporting RSE — tout en montant rapidement en compétences sur les outils métier (SAP, Power BI, WMS/TMS). Les enjeux de transformation des chaînes d'approvisionnement face aux contraintes carbone et réglementaires (CSRD, scope 3) m'intéressent particulièrement.</p>
-            <p>Je crois que la supply chain est l'un des rares postes d'observation où les arbitrages financiers, opérationnels et environnementaux se rencontrent quotidiennement. C'est ce qui m'attire.</p>
-          </div>
-          <aside class="about-stats reveal-stagger" aria-label="Chiffres clés">
-            <div class="stat-card">
-              <div class="stat-value"><span data-count="7" data-suffix="+" data-duration="1200">0</span></div>
-              <div class="stat-label">Outils métier maîtrisés : SAP B1, Power BI, Excel avancé, Sage, EBP, CEGID, Access</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value"><span data-count="810" data-duration="1400">0</span></div>
-              <div class="stat-label">Score TOEIC<br>(Anglais B2 confirmé)</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value"><span data-count="3" data-duration="1300">0</span></div>
-              <div class="stat-label">Langues maîtrisées : français, anglais, espagnol</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value"><span data-count="2026" data-duration="1600">0</span></div>
-              <div class="stat-label">Année d'obtention prévue du Master PGE</div>
-            </div>
-          </aside>
-        </div>
+      <div class="stock__chart">
+        <svg viewBox="0 0 580 222" role="img" aria-labelledby="stockTitle stockDesc" id="stockSvg">
+<title id="stockTitle">Niveau de stock simulé sur 12 semaines</title>
+<desc id="stockDesc">Avec réassorts, le stock reste au-dessus du stock de sécurité malgré un pic de demande en semaine 6. Sans réassort, il tombe à zéro à partir de la semaine 6.</desc>
+<line class="stock__axis" x1="44" x2="568" y1="198.0" y2="198.0"/><text class="stock__tick" x="36" y="202.0" text-anchor="end">0</text><line class="stock__axis" x1="44" x2="568" y1="108.0" y2="108.0"/><text class="stock__tick" x="36" y="112.0" text-anchor="end">50</text><line class="stock__axis" x1="44" x2="568" y1="18.0" y2="18.0"/><text class="stock__tick" x="36" y="22.0" text-anchor="end">100</text>
+<g class="stock__rupture"><rect x="301.6" y="153.0" width="266.4" height="45.0"/><text x="434.8" y="177.0" text-anchor="middle">Rupture à partir de la semaine 6</text></g>
+<line class="stock__safety" x1="44" x2="568" y1="153.0" y2="153.0"/>
+<text class="stock__safety-label" x="568" y="146.0" text-anchor="end">Stock de sécurité</text>
+<path class="stock__area" id="stockArea" d="M44.0 50.4 L87.7 72.0 L131.3 93.6 L175.0 113.4 L175.0 43.2 L218.7 64.8 L262.3 88.2 L306.0 126.0 L349.7 144.0 L349.7 46.8 L393.3 68.4 L437.0 88.2 L480.7 108.0 L524.3 127.8 L524.3 48.6 L568.0 70.2 L568.0 198 L44.0 198 Z"/>
+<path class="stock__line" id="stockLine" d="M44.0 50.4 L87.7 72.0 L131.3 93.6 L175.0 113.4 L175.0 43.2 L218.7 64.8 L262.3 88.2 L306.0 126.0 L349.7 144.0 L349.7 46.8 L393.3 68.4 L437.0 88.2 L480.7 108.0 L524.3 127.8 L524.3 48.6 L568.0 70.2"/>
+<g class="stock__order" style="--d:0.75s"><circle cx="175.0" cy="43.2" r="5"/><text x="184.0" y="35.2">Réassort</text></g><g class="stock__order" style="--d:1.47s"><circle cx="349.7" cy="46.8" r="5"/><text x="358.7" y="38.8">Réassort</text></g><g class="stock__order" style="--d:2.19s"><circle cx="524.3" cy="48.6" r="5"/><text x="533.3" y="40.6">Réassort</text></g>
+<line class="stock__guide" id="stockGuide" x1="0" x2="0" y1="18" y2="198"/>
+<circle class="stock__dot" id="stockDot" r="5" cx="0" cy="0"/>
+<text class="stock__tick" x="44.0" y="216" text-anchor="middle">S0</text><text class="stock__tick" x="131.3" y="216" text-anchor="middle">S2</text><text class="stock__tick" x="218.7" y="216" text-anchor="middle">S4</text><text class="stock__tick" x="306.0" y="216" text-anchor="middle">S6</text><text class="stock__tick" x="393.3" y="216" text-anchor="middle">S8</text><text class="stock__tick" x="480.7" y="216" text-anchor="middle">S10</text><text class="stock__tick" x="568.0" y="216" text-anchor="middle">S12</text>
+<rect class="stock__hit" x="44" y="18" width="524" height="180"/>
+</svg>
+        <div class="stock__tip" id="stockTip" aria-hidden="true"></div>
       </div>
-    </section>
-
-
-    <!-- PARCOURS -->
-    <section class="section section-warm" id="parcours">
-      <div class="container">
-        <header class="section-header reveal">
-          <p class="eyebrow">Parcours professionnel</p>
-          <h2 class="section-title">Expériences <em>terrain</em>.</h2>
-          <p class="section-subtitle">Stages opérationnels et missions de terrain depuis 2022.</p>
-        </header>
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Août 2024 — Décembre 2024 · 5 mois</p>
-            <h3 class="timeline-title">Stagiaire Achats &amp; Logistique Internationale</h3>
-            <p class="timeline-org">ATLAS Réunion — Sainte-Clotilde</p>
-            <p class="timeline-desc">Mission de fin d'études sur les opérations achats et logistique d'un acteur retail régional, réparties sur trois axes complémentaires.</p>
-            <ul class="timeline-list">
-              <li>Planification des réassorts et optimisation des prix de revient sur Excel et ERP interne — <strong>réduction de 12 % des risques de rupture de stock</strong>.</li>
-              <li>Suivi des opérations d'import sur SAP Business One : application des Incoterms, contrôle des coûts de transport maritime, suivi budgétaire des expéditions.</li>
-              <li>Coordination logistique avec les transitaires et le service financier : gestion des documents douaniers, contrôle des factures transporteurs.</li>
-            </ul>
-            <div class="timeline-tags">
-              <span class="tag">SAP Business One</span>
-              <span class="tag">Excel avancé</span>
-              <span class="tag">Achats import</span>
-              <span class="tag">Incoterms</span>
-              <span class="tag">Coordination transitaires</span>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Janvier 2024 — Juin 2024 · Semestre international</p>
-            <h3 class="timeline-title">Semestre académique</h3>
-            <p class="timeline-org">Campus OMNES London — Londres</p>
-            <p class="timeline-desc">Immersion académique à Londres : Financial Markets, Sales Negotiations, Accounting, Management of Events. Engagement bénévole en parallèle (aide alimentaire, sensibilisation environnementale).</p>
-            <p class="timeline-desc" style="margin-top:12px;"><strong>TOEIC 810 (B2)</strong> validé sur la période.</p>
-            <div class="timeline-tags">
-              <span class="tag">Anglais B2</span>
-              <span class="tag">Finance</span>
-              <span class="tag">Négociation</span>
-              <span class="tag">Bénévolat</span>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Juin 2022 — Novembre 2022 · 6 mois</p>
-            <h3 class="timeline-title">Stagiaire Assistant Comptable</h3>
-            <p class="timeline-org">Exco Anis Experts — La Réunion</p>
-            <p class="timeline-desc">Premier stage long en cabinet d'expertise comptable. Fiabilisation des écritures sur Sage, gestion des comptes clients/fournisseurs, rapprochements bancaires, archivage méthodique des dossiers.</p>
-            <div class="timeline-tags">
-              <span class="tag">Sage</span>
-              <span class="tag">Comptabilité</span>
-              <span class="tag">Rapprochements</span>
-              <span class="tag">Rigueur</span>
-            </div>
-          </article>
-        </div>
+      <div class="stock__foot">
+        <p class="stock__caption" id="stockCaption" aria-live="polite">Avec des réassorts passés à temps, le stock ne descend jamais sous le stock de sécurité, même après le pic de demande de la semaine 6.</p>
+        <button type="button" class="stock__replay" id="stockReplay" aria-label="Rejouer l'animation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></button>
       </div>
-    </section>
+      <p class="stock__hint">Survolez ou touchez la courbe pour lire le stock semaine par semaine. Illustration du travail mené chez ATLAS Réunion.</p>
+    </figure>
+  </div>
+</section>
 
+<section class="facts" aria-label="En bref">
+  <div class="wrap">
+    <dl>
+      <div><dt>Disponibilité</dt><dd>6 mois, début entre janvier et mars 2027</dd></div>
+      <div><dt>Lieu</dt><dd>Paris et Île-de-France</dd></div>
+      <div><dt>Postes visés</dt><dd>Supply planning, approvisionnement, analyse supply chain</dd></div>
+      <div><dt>Langues</dt><dd>Français, anglais B2 (TOEIC 810), espagnol B2</dd></div>
+    </dl>
+  </div>
+</section>
 
-    <!-- PROJETS -->
-    <section class="section section-cream" id="projets">
-      <div class="container">
-        <header class="section-header reveal">
-          <p class="eyebrow">Travaux &amp; publications</p>
-          <h2 class="section-title">Projets &amp; <em>analyses</em>.</h2>
-          <p class="section-subtitle">Deux travaux qui résument ma façon de travailler.</p>
-        </header>
-        <div class="projects-grid">
-          <article class="project-card reveal">
-            <p class="project-tag">Projet académique · M2 ESCE</p>
-            <h3 class="project-title">Repenser la chaîne d'approvisionnement de Carrefour face aux défis RSE</h3>
-            <p class="project-desc">Diagnostic carbone, scorecard fournisseurs et plan de transformation 2026–2030. Décomposition du scope 3 (98 % des émissions du groupe), modélisation paramétrique de quatre leviers de décarbonation, business case complet avec NPV à 5 ans.</p>
-            <ul class="project-stats">
-              <li><strong>11,8 M</strong> tCO₂e évités/an modélisés</li>
-              <li><strong>+177 M€</strong> NPV portefeuille sur 5 ans</li>
-              <li><strong>20 fournisseurs</strong> scorés sur 6 critères pondérés</li>
-            </ul>
-            <a href="assets/projet-carrefour-rse.pdf" target="_blank" rel="noopener" class="project-link">
-              Télécharger la présentation
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
-            </a>
-          </article>
-          <article class="project-card reveal">
-            <p class="project-tag">Article · Avril 2026</p>
-            <h3 class="project-title">L'IA générative dans la Supply Chain : entre promesses marketing et réalités opérationnelles</h3>
-            <p class="project-desc">Analyse critique du décalage entre la promesse éditeur (190 Mds$ de valeur potentielle selon McKinsey) et la réalité du terrain (95 % des pilotes en échec selon le MIT). Tour d'horizon des cas d'usage Walmart, Maersk et Kuehne+Nagel, et patterns du succès.</p>
-            <ul class="project-stats">
-              <li><strong>3</strong> cas d'école analysés</li>
-              <li><strong>7</strong> sources de référence (McKinsey, Gartner, MIT)</li>
-              <li><strong>~1 800</strong> mots</li>
-            </ul>
-            <a href="article.html" class="project-link">
-              Lire l'article
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"/>
-                <polyline points="12 5 19 12 12 19"/>
-              </svg>
-            </a>
-          </article>
+<section class="section" id="parcours">
+  <div class="wrap section__head">
+    <h2 class="section__title">Parcours</h2>
+    <div class="section__body section__body--wide">
+      <div class="about" data-reveal>
+        <div>
+          <p class="lede">Je suis en dernière année du Master Supply Chain de l'ESCE. J'ai déjà travaillé sur des flux réels chez un distributeur à La Réunion : réassorts, imports maritimes, coûts de revient.</p>
+          <p>À l'aise sur Excel, Power BI et SAP, j'aime transformer des données en décisions concrètes. Pour mon stage de fin d'études, je cherche une équipe planification ou approvisionnement, idéalement dans le luxe, la cosmétique ou le retail.</p>
         </div>
+        <img class="about__photo" src="assets/naim.jpg" alt="Portrait de Naim Noor" width="180" height="225" loading="lazy">
       </div>
-    </section>
 
+      <ol class="timeline" id="timeline">
+        <li class="tl"><a href="#formation"><span class="tl__date">2021</span><span class="tl__label">Bac STMG, gestion et finance</span></a></li>
+        <li class="tl"><a href="#formation"><span class="tl__date">2022</span><span class="tl__label">Entrée à l'ESCE</span></a></li>
+        <li class="tl"><a href="#experience-exco"><span class="tl__date">Juin 2022</span><span class="tl__label">Stage comptable, Exco Anis Experts</span></a></li>
+        <li class="tl"><a href="#formation"><span class="tl__date">2024</span><span class="tl__label">Semestre à Londres</span></a></li>
+        <li class="tl"><a href="#experience"><span class="tl__date">Août 2024</span><span class="tl__label">Stage achats et logistique, ATLAS Réunion</span></a></li>
+        <li class="tl"><a href="#projets"><span class="tl__date">2026</span><span class="tl__label">Projet supply chain Carrefour</span></a></li>
+        <li class="tl tl--next"><a href="#contact"><span class="tl__date">Janvier 2027</span><span class="tl__label">Stage de fin d'études : votre équipe ?</span></a></li>
+      </ol>
+    </div>
+  </div>
+</section>
 
-    <!-- FORMATION -->
-    <section class="section section-dark" id="formation" data-nav-dark>
-      <div class="container">
-        <header class="section-header reveal">
-          <p class="eyebrow">Parcours académique</p>
-          <h2 class="section-title">Formation &amp; <em>engagements</em>.</h2>
-          <p class="section-subtitle">Cinq années de formation et un attachement durable à l'engagement bénévole.</p>
-        </header>
-        <div class="edu-grid reveal-stagger">
-          <article class="edu-card">
-            <p class="edu-status">En cours</p>
-            <p class="edu-period">2022 — 2027</p>
-            <h3 class="edu-degree">Master Programme Grande École</h3>
-            <p class="edu-school">Spécialisation Supply Chain · ESCE International Business School, Paris</p>
-            <p class="edu-modules"><strong>Modules clés :</strong> Digital Supply Chain · Gestion des flux · Procurement &amp; logistique durable · Commerce international · Finance des organisations · Géopolitique · Management</p>
-          </article>
-          <article class="edu-card">
-            <p class="edu-status done">Diplôme initial</p>
-            <p class="edu-period">2021</p>
-            <h3 class="edu-degree">Baccalauréat STMG</h3>
-            <p class="edu-school">Spécialité Gestion-Finance · Mention Assez Bien</p>
-            <p class="edu-modules">Premier socle de gestion d'entreprise et de comptabilité. Découverte des fondamentaux financiers qui ont orienté la suite du parcours.</p>
-          </article>
+<section class="section section--white" id="experience">
+  <div class="wrap section__head">
+    <h2 class="section__title">Expérience</h2>
+    <div class="section__body">
+      <article class="job" data-reveal>
+        <div class="job__top">
+          <h3 class="job__role">Stagiaire Achats et Logistique Internationale</h3>
+          <span class="job__date">Août à décembre 2024</span>
         </div>
-        <div class="engagements reveal">
-          <h3 class="engagements-title">Engagements &amp; activités</h3>
-          <ul class="engagements-list">
-            <li class="engagement-item"><strong>2024 — Londres</strong> Bénévolat aide alimentaire et sensibilisation environnementale dans le cadre du semestre international.</li>
-            <li class="engagement-item"><strong>2021–2022 — La Réunion</strong> Bénévolat VEMD : préparation et distribution de 900 colis alimentaires à des familles en difficulté.</li>
-            <li class="engagement-item"><strong>Théâtre — Pratique régulière</strong> Adaptation, improvisation, gestion du stress en représentation. Une école de prise de parole.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- COMPÉTENCES -->
-    <section class="section section-dark" id="competences" data-nav-dark>
-      <div class="container">
-        <header class="section-header reveal">
-          <p class="eyebrow">Compétences</p>
-          <h2 class="section-title">Outils &amp; <em>expertises</em>.</h2>
-          <p class="section-subtitle">Ce que je sais faire, concrètement.</p>
-        </header>
-        <div class="skills-grid reveal-stagger">
-          <div class="skill-category">
-            <p class="skill-category-num">01 ·</p>
-            <h3 class="skill-category-title">Analyse &amp; data</h3>
-            <ul class="skill-list">
-              <li>Power BI</li>
-              <li>Excel avancé (TCD, macros, formules complexes)</li>
-              <li>Microsoft Access</li>
-              <li>Notions SQL</li>
-              <li>Data visualisation</li>
-            </ul>
-          </div>
-          <div class="skill-category">
-            <p class="skill-category-num">02 ·</p>
-            <h3 class="skill-category-title">ERP &amp; systèmes</h3>
-            <ul class="skill-list">
-              <li>SAP Business One</li>
-              <li>EBP, CEGID, SAGE</li>
-              <li>Notions WMS / TMS</li>
-              <li>Suite Microsoft 365</li>
-              <li>Outils collaboratifs Teams, Slack</li>
-            </ul>
-          </div>
-          <div class="skill-category">
-            <p class="skill-category-num">03 ·</p>
-            <h3 class="skill-category-title">Méthodes &amp; certifications</h3>
-            <ul class="skill-list">
-              <li>Lean Management — Yellow Belt</li>
-              <li>Certification TechAway</li>
-              <li>Gestion de projet</li>
-              <li>Reporting RSE / scope 3</li>
-              <li>Théâtre — gestion du stress, prise de parole</li>
-            </ul>
-          </div>
-        </div>
-        <div class="languages reveal">
-          <div class="language">
-            <span class="language-code">FR</span>
-            <span class="language-meta"><strong>Français</strong> · Langue maternelle</span>
-          </div>
-          <div class="language">
-            <span class="language-code">EN</span>
-            <span class="language-meta"><strong>Anglais</strong> · B2 — TOEIC 810</span>
-          </div>
-          <div class="language">
-            <span class="language-code">ES</span>
-            <span class="language-meta"><strong>Espagnol</strong> · B2 confirmé</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- RECOMMANDATION -->
-    <section class="section section-warm" id="recommandation">
-      <div class="container">
-        <header class="section-header reveal" style="text-align:center; margin-bottom:48px;">
-          <p class="eyebrow" style="justify-content:center;"><span style="margin-left:44px;">Recommandation professionnelle</span></p>
-          <h2 class="section-title">Ce qu'on dit de <em>moi</em>.</h2>
-        </header>
-        <blockquote class="quote-block reveal">
-          <span class="quote-mark" aria-hidden="true">"</span>
-          <p class="quote-text">Naim a démontré une grande rigueur, une réelle capacité d'adaptation et une autonomie appréciable pour un profil junior. Il a fait preuve d'un sens aigu de l'organisation et d'une bonne maîtrise des outils informatiques, ce qui lui a permis de prendre en main rapidement les processus en place et de proposer des améliorations pertinentes.</p>
-          <footer class="quote-author">
-            <p class="quote-author-name">Hanna MOHAMED</p>
-            <p class="quote-author-role">Responsable Achats &amp; Logistique, ATLAS Réunion</p>
-          </footer>
-          <a href="assets/lettre-recommandation.pdf" target="_blank" rel="noopener" class="quote-cta">
-            Lire la lettre complète
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
+        <p class="job__org">ATLAS Réunion, groupe YOUFA, La Réunion</p>
+        <ul class="list">
+          <li>Planification des réassorts à partir de l'analyse des ventes par gamme, avec un <span class="key">risque de rupture réduit de 12 %</span> (Excel, ERP interne)</li>
+          <li>Calcul du coût de revient par produit pour ajuster les marges, côté fournisseurs locaux et internationaux comme côté clients</li>
+          <li>Suivi des commandes import avec les services finance et logistique, application des Incoterms et suivi budgétaire des expéditions (SAP Business One)</li>
+          <li>Préparation des documents de dédouanement, contrôle des factures transporteurs au regard des délais de livraison et refacturation des écarts</li>
+        </ul>
+        <ul class="tags" aria-label="Mots-clés"><li>Excel</li><li>SAP Business One</li><li>ERP interne</li><li>Incoterms</li></ul>
+        <blockquote class="quote">
+          <p>« Tout au long de sa mission, Naim a démontré une grande rigueur, une réelle capacité d'adaptation et une autonomie appréciable pour un profil junior. »</p>
+          <footer>Hanna Mohamed, Responsable Achats et Logistique, ATLAS Réunion</footer>
+          <a class="btn btn--small" href="assets/lettre-recommandation.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>Lire la lettre de recommandation</a>
         </blockquote>
+      </article>
+      <article class="job" id="experience-exco" data-reveal>
+        <div class="job__top">
+          <h3 class="job__role">Stagiaire Assistant Comptable</h3>
+          <span class="job__date">Juin à novembre 2022</span>
+        </div>
+        <p class="job__org">Exco Anis Experts, cabinet d'expertise comptable, La Réunion</p>
+        <ul class="list">
+          <li>Contrôle et correction des écritures comptables pour fiabiliser les données financières (Sage)</li>
+          <li>Tenue des comptes clients et fournisseurs, rapprochements bancaires, classement et archivage des pièces</li>
+        </ul>
+        <ul class="tags" aria-label="Mots-clés"><li>Sage</li><li>Rapprochements bancaires</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="projets">
+  <div class="wrap section__head">
+    <h2 class="section__title">Projets</h2>
+    <div class="section__body">
+      <div data-reveal>
+        <h3 class="job__role">Décarboner la supply chain de Carrefour</h3>
+        <p class="job__org">Projet académique, Master 2 ESCE, 2026</p>
+        <p>La question de départ : comment Carrefour peut atteindre ses objectifs climat 2030 (SBTi) en transformant sa supply chain, sans abîmer sa marge. Le scope 3, c'est-à-dire les fournisseurs, le transport et l'usage des produits, pèse 98 % de ses émissions. C'est donc là que j'ai cherché les leviers.</p>
+        <p>J'ai noté 20 fournisseurs sur 6 critères pondérés, chiffré 4 leviers de décarbonation dans un modèle Excel de 7 onglets (simulateur, business case, tableau de bord, macros VBA), puis calculé le retour sur investissement de chacun. Le modèle est téléchargeable : vous pouvez changer les hypothèses du simulateur et voir le tableau de bord se mettre à jour.</p>
       </div>
-    </section>
-
-
-    <!-- CONTACT -->
-    <section class="section section-cream" id="contact">
-      <div class="container">
-        <div class="contact reveal">
-          <header class="section-header" style="text-align:center; margin-bottom:24px;">
-            <p class="eyebrow" style="justify-content:center;"><span style="margin-left:44px;">Entrer en contact</span></p>
-            <h2 class="section-title">Discutons de votre prochaine <em>alternance</em>.</h2>
-            <p class="section-subtitle" style="margin-left:auto; margin-right:auto;">Disponible pour échanger sur les opportunités d'alternance Supply Chain à partir d'août 2026, en Île-de-France. Réponse sous 24 h.</p>
-          </header>
-          <div class="contact-channels">
-            <a href="mailto:naimnm10@gmail.com?subject=Opportunit%C3%A9%20d%27alternance%20Supply%20Chain" class="contact-channel" aria-label="Envoyer un email à Naim">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              <span class="contact-channel-label">Email</span>
-              <span class="contact-channel-value">naimnm10@gmail.com</span>
-            </a>
-            <a href="https://www.linkedin.com/in/naim-noor" target="_blank" rel="noopener" class="contact-channel" aria-label="Profil LinkedIn de Naim">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-              <span class="contact-channel-label">LinkedIn</span>
-              <span class="contact-channel-value">linkedin.com/in/naim-noor</span>
-            </a>
-            <a href="tel:+33614507566" class="contact-channel" aria-label="Téléphoner à Naim">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              <span class="contact-channel-label">Téléphone</span>
-              <span class="contact-channel-value">+33 6 14 50 75 66</span>
-            </a>
-          </div>
-          <a href="assets/cv-naim-noor.pdf" download="CV-Naim-Noor.pdf" target="_blank" rel="noopener" class="btn btn-light">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Télécharger mon CV (PDF)
-          </a>
-        </div>
+      <div class="project__figures" data-reveal>
+        <div><strong><span class="num" data-count="11.8" data-dec="1">11,8</span> Mt</strong><span>de CO₂e évitées par an, 4 leviers cumulés</span></div>
+        <div><strong>+<span class="num" data-count="177" data-dec="0">177</span> M€</strong><span>de VAN sur 5 ans, pour 41 M€ investis</span></div>
+        <div><strong><span class="num" data-count="20" data-dec="0">20</span></strong><span>fournisseurs notés sur 6 critères</span></div>
       </div>
-    </section>
-
-  </main>
-
-  <footer class="footer" data-nav-dark>
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#main" class="logo">Naim Noor<span class="dot" aria-hidden="true"></span></a>
-          <p class="footer-tagline">« Comprendre les flux pour anticiper les enjeux. »</p>
-        </div>
-        <div class="footer-col">
-          <p class="footer-col-title">Navigation</p>
-          <ul>
-            <li><a href="#a-propos">À propos</a></li>
-            <li><a href="#parcours">Parcours</a></li>
-            <li><a href="#projets">Projets</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <p class="footer-col-title">Suivre</p>
-          <ul>
-            <li><a href="https://www.linkedin.com/in/naim-noor" target="_blank" rel="noopener">LinkedIn</a></li>
-            <li><a href="mailto:naimnm10@gmail.com">Email</a></li>
-            <li><a href="tel:+33614507566">Téléphone</a></li>
-            <li><a href="assets/cv-naim-noor.pdf" download="CV-Naim-Noor.pdf" target="_blank" rel="noopener">Télécharger le CV</a></li>
-          </ul>
-        </div>
+      <div class="levers" id="levers" role="figure" aria-labelledby="leversTitle">
+        <p class="levers__title" id="leversTitle">Émissions évitées par levier</p>
+        <p class="levers__note">En millions de tonnes de CO₂e par an. Survolez une barre pour voir sa part du total.</p>
+        <div class="lever lever--top" tabindex="0" data-share="72 %"><span class="lever__name">Engagement fournisseurs</span><span class="lever__track"><span class="lever__bar" style="--w:100%"></span></span><span class="lever__val">8,46</span></div>
+        <div class="lever" tabindex="0" data-share="17 %"><span class="lever__name">Report de la route vers le rail</span><span class="lever__track"><span class="lever__bar" style="--w:24.3%"></span></span><span class="lever__val">2,06</span></div>
+        <div class="lever" tabindex="0" data-share="9 %"><span class="lever__name">Reformulation des marques propres</span><span class="lever__track"><span class="lever__bar" style="--w:12.9%"></span></span><span class="lever__val">1,09</span></div>
+        <div class="lever" tabindex="0" data-share="2 %"><span class="lever__name">Anti-gaspillage</span><span class="lever__track"><span class="lever__bar" style="--w:2.5%"></span></span><span class="lever__val">0,21</span></div>
       </div>
-      <div class="footer-bottom">
-        <p>© <span data-year>2026</span> Naim NOOR · Master 2 Supply Chain · ESCE Business School Paris</p>
-        <p>Conçu &amp; développé avec exigence.</p>
+      <p data-reveal>Ce que j'en retiens : l'engagement des fournisseurs représente à lui seul plus de 70 % du gain. Et ce levier ne se pilote pas sans données fournisseurs structurées.</p>
+      <div class="links" data-reveal>
+        <a class="btn btn--primary" href="assets/projet-carrefour-rse.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>Voir le rapport complet</a>
+        <a class="btn btn--ghost" href="assets/projet-carrefour-rse.pdf" download="Projet Carrefour supply chain RSE - Naim NOOR.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Télécharger (PDF, 28 pages)</a>
+        <a class="btn btn--ghost" href="assets/projet-carrefour-modele-excel.xlsx" download="Projet Carrefour supply chain RSE - modele Excel - Naim NOOR.xlsx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg>Télécharger le modèle Excel</a>
+      </div>
+
+      <a class="teaser" href="article.html" data-reveal>
+        <p class="teaser__meta">Article, avril 2026, 4 minutes de lecture</p>
+        <p class="teaser__title">L'IA générative dans la supply chain : entre promesses et réalité du terrain</p>
+        <p>Pourquoi 95 % des projets pilotes n'apportent rien, et ce que font ceux qui réussissent.</p>
+        <span class="teaser__more">Lire l'article</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="formation">
+  <div class="wrap section__head">
+    <h2 class="section__title">Formation</h2>
+    <div class="section__body">
+      <div class="edu" data-reveal>
+        <div class="job__top"><h3 class="job__role">Master Grande École, spécialisation Supply Chain</h3><span class="job__date">2022 à 2027</span></div>
+        <p class="job__org">ESCE International Business School, Paris</p>
+        <p>Digital supply chain, gestion des flux, achats et logistique durable, finance des organisations, commerce international.</p>
+      </div>
+      <div class="edu" data-reveal>
+        <div class="job__top"><h3 class="job__role">Semestre international</h3><span class="job__date">2024</span></div>
+        <p class="job__org">OMNES Education, Londres</p>
+        <p>Cours en anglais : Financial Markets, Sales Negotiation, Accounting. En parallèle, bénévolat dans une association d'aide alimentaire.</p>
+      </div>
+      <div class="edu" data-reveal>
+        <div class="job__top"><h3 class="job__role">Baccalauréat STMG, spécialité Gestion et Finance</h3><span class="job__date">2021</span></div>
+        <p class="job__org">La Réunion, mention Assez Bien</p>
+        <p>Premières bases en gestion, comptabilité et finance d'entreprise.</p>
       </div>
     </div>
-  </footer>
+  </div>
+</section>
 
-<script>
-(function() {
-  'use strict';
 
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+<section class="section section--white" id="competences">
+  <div class="wrap section__head">
+    <h2 class="section__title">Compétences</h2>
+    <div class="section__body section__body--wide">
+      <div class="skills-tabs" role="tablist" aria-label="Type de compétences" data-reveal>
+        <button class="skills-tab is-on" role="tab" aria-selected="true" aria-controls="panel-hard" id="tab-hard" type="button">Hard skills</button>
+        <button class="skills-tab" role="tab" aria-selected="false" aria-controls="panel-soft" id="tab-soft" type="button" tabindex="-1">Soft skills</button>
+      </div>
 
-  // Navbar scroll
-  const navbar = document.querySelector('.navbar');
-  if (navbar) {
-    const onScroll = () => {
-      if (window.scrollY > 24) navbar.classList.add('scrolled');
-      else navbar.classList.remove('scrolled');
-    };
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-  }
+      <div class="skills-panel is-on" id="panel-hard" role="tabpanel" aria-labelledby="tab-hard">
+        <div class="hard">
+          <div class="hard__group" data-reveal>
+            <p class="hard__title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>Data et reporting</p>
+            <ul class="chips"><li>Excel avancé</li><li>Tableaux croisés dynamiques</li><li>Macros VBA</li><li>Power Query</li><li>Power BI</li><li>Access</li><li>SQL</li></ul>
+          </div>
+          <div class="hard__group" data-reveal>
+            <p class="hard__title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>ERP et logiciels</p>
+            <ul class="chips"><li>SAP Business One</li><li>Sage</li><li>EBP</li><li>CEGID</li><li>Notions WMS et TMS</li><li>Microsoft Office</li></ul>
+          </div>
+          <div class="hard__group" data-reveal>
+            <p class="hard__title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>Supply chain</p>
+            <ul class="chips"><li>Réapprovisionnement</li><li>Gestion des stocks</li><li>Prix de revient</li><li>Incoterms</li><li>Documents douaniers</li><li>Scorecard fournisseurs</li><li>Analyse carbone scope 3</li><li>Notions de Lean (Yellow Belt)</li></ul>
+          </div>
+          <div class="hard__group" data-reveal>
+            <p class="hard__title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Langues</p>
+            <ul class="langs">
+              <li><span>Français</span><span>Langue maternelle</span></li>
+              <li><span>Anglais</span><span>B2, TOEIC 810</span></li>
+              <li><span>Espagnol</span><span>B2</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="certs" data-reveal><strong>Certification :</strong> TechAway, programme de DataScientest pour les étudiants du groupe OMNES Education.</p>
+      </div>
 
-  // Navbar dark/light
-  const darkSections = document.querySelectorAll('[data-nav-dark]');
-  if (darkSections.length && navbar) {
-    const navObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          navbar.classList.add('dark');
-        } else {
-          const anyVisible = Array.from(darkSections).some(s => {
-            const rect = s.getBoundingClientRect();
-            return rect.top < 80 && rect.bottom > 80;
-          });
-          if (!anyVisible) navbar.classList.remove('dark');
-        }
-      });
-    }, { rootMargin: '-72px 0px -90% 0px' });
-    darkSections.forEach(s => navObserver.observe(s));
-  }
+      <div class="skills-panel" id="panel-soft" role="tabpanel" aria-labelledby="tab-soft" hidden>
+        <p class="soft__intro">Chaque qualité est tirée de la lettre de recommandation de ma responsable chez ATLAS Réunion, ou de mes activités.</p>
+        <div class="soft">
+          <article class="soft__card"><h3>Rigueur</h3><p>« Naim a démontré une grande rigueur »</p><span>Lettre de recommandation, ATLAS Réunion</span></article>
+          <article class="soft__card"><h3>Autonomie</h3><p>« une autonomie appréciable pour un profil junior »</p><span>Lettre de recommandation, ATLAS Réunion</span></article>
+          <article class="soft__card"><h3>Adaptation</h3><p>« une réelle capacité d'adaptation »</p><span>Lettre de recommandation, ATLAS Réunion</span></article>
+          <article class="soft__card"><h3>Organisation</h3><p>« un sens aigu de l'organisation »</p><span>Lettre de recommandation, ATLAS Réunion</span></article>
+          <article class="soft__card"><h3>Relationnel</h3><p>« Son sérieux, sa proactivité et son bon relationnel en font un collaborateur apprécié de tous »</p><span>Lettre de recommandation, ATLAS Réunion</span></article>
+          <article class="soft__card"><h3>Prise de parole</h3><p>Ateliers et représentations de théâtre : improvisation, gestion du stress, parler devant un public.</p><span>Théâtre</span></article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-  // Mobile menu
-  const burger = document.querySelector('.burger');
-  const mobileMenu = document.querySelector('.mobile-menu');
-  if (burger && mobileMenu) {
-    burger.addEventListener('click', () => {
-      const isOpen = burger.classList.toggle('open');
-      mobileMenu.classList.toggle('open', isOpen);
-      document.body.style.overflow = isOpen ? 'hidden' : '';
-      burger.setAttribute('aria-expanded', isOpen);
-    });
-    mobileMenu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        burger.classList.remove('open');
-        mobileMenu.classList.remove('open');
-        document.body.style.overflow = '';
-        burger.setAttribute('aria-expanded', 'false');
-      });
-    });
-  }
+<section class="section" id="engagements">
+  <div class="wrap section__head">
+    <h2 class="section__title">Engagements</h2>
+    <div class="section__body section__body--wide">
+      <div class="cards">
+        <article class="card" data-reveal>
+          <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
+          <p class="card__meta">La Réunion, 2021 à 2022</p>
+          <h3 class="card__title">Bénévole à l'association VEMD</h3>
+          <p>Préparation et distribution de <strong>900 colis alimentaires</strong> pour des familles en difficulté.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+          <p class="card__meta">Londres, 2024</p>
+          <h3 class="card__title">Aide alimentaire et sensibilisation environnementale</h3>
+          <p>Bénévolat dans une association pendant mon semestre international.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v6a8 8 0 0 1-16 0z"/><path d="M9 10h.01M15 10h.01M9 14c1.5 1.5 4.5 1.5 6 0"/></svg></span>
+          <p class="card__meta">Pratique régulière</p>
+          <h3 class="card__title">Théâtre</h3>
+          <p>Ateliers et représentations. C'est là que j'ai appris à improviser et à garder mon calme devant un public.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
 
-  // Scroll reveal
-  if (reduceMotion) {
-    document.querySelectorAll('.reveal, .reveal-stagger, .timeline-item').forEach(el => el.classList.add('in-view'));
-  } else {
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in-view');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
-    document.querySelectorAll('.reveal, .reveal-stagger, .timeline-item').forEach(el => revealObserver.observe(el));
-  }
+<section class="section section--white" id="questions">
+  <div class="wrap section__head">
+    <h2 class="section__title">Questions pratiques</h2>
+    <div class="section__body">
+      <div class="faq" data-reveal>
+        <details><summary>Quand pouvez-vous commencer ?</summary><div><p>Entre janvier et mars 2027, pour un stage de 6 mois à temps plein.</p></div></details>
+        <details><summary>Où pouvez-vous travailler ?</summary><div><p>À Paris et partout en Île-de-France.</p></div></details>
+        <details><summary>Le stage est-il conventionné ?</summary><div><p>Oui. C'est le stage de fin d'études de mon Master à l'ESCE, la convention est signée avec l'école.</p></div></details>
+        <details><summary>Pouvez-vous travailler en anglais ?</summary><div><p>Oui. J'ai un niveau B2 (TOEIC 810) et j'ai suivi un semestre de cours en anglais à Londres.</p></div></details>
+        <details><summary>Quels outils maîtrisez-vous déjà ?</summary><div><p>Excel avancé (TCD, VBA, Power Query), Power BI et SAP Business One, que j'ai utilisé pendant mon stage chez ATLAS Réunion.</p></div></details>
+      </div>
+      <div class="docs" data-reveal>
+        <p class="docs__title">Tous mes documents</p>
+        <ul>
+          <li><a href="assets/cv-naim-noor.pdf" download="CV Naim NOOR - Stage Supply Chain.pdf"><span>CV</span><small>PDF, 1 page</small></a></li>
+          <li><a href="assets/lettre-recommandation.pdf" target="_blank" rel="noopener"><span>Lettre de recommandation</span><small>PDF, ATLAS Réunion</small></a></li>
+          <li><a href="assets/projet-carrefour-rse.pdf" target="_blank" rel="noopener"><span>Rapport projet Carrefour</span><small>PDF, 28 pages</small></a></li>
+          <li><a href="assets/projet-carrefour-modele-excel.xlsx" download="Projet Carrefour supply chain RSE - modele Excel - Naim NOOR.xlsx"><span>Modèle Excel du projet Carrefour</span><small>XLSX, 7 onglets</small></a></li>
+          <li><a href="article.html"><span>Article sur l'IA générative</span><small>4 minutes de lecture</small></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section contact" id="contact">
+  <div class="wrap section__head">
+    <h2 class="section__title">Contact</h2>
+    <div class="section__body">
+      <p class="lede">Vous avez un stage en planification ou en approvisionnement à pourvoir début 2027 ? Écrivez-moi.</p>
+      <ul class="contact__list">
+        <li><span>Email</span><div class="contact__row"><a href="mailto:naimnm10@gmail.com">naimnm10@gmail.com</a><button class="chip" data-copy="naimnm10@gmail.com" type="button">Copier</button></div></li>
+        <li><span>Téléphone</span><div class="contact__row"><a href="tel:+33614507566">06 14 50 75 66</a><button class="chip" data-copy="+33614507566" type="button">Copier</button></div></li>
+        <li><span>LinkedIn</span><div class="contact__row"><a href="https://www.linkedin.com/in/na%C3%AFm-noor-m-455414230/" target="_blank" rel="noopener">Profil LinkedIn de Naim Noor</a></div></li>
+      </ul>
+      <div class="contact__actions">
+        <a class="btn btn--primary" href="mailto:naimnm10@gmail.com?subject=Stage%20Supply%20Chain%202027"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Écrire un email</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/na%C3%AFm-noor-m-455414230/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>Voir mon LinkedIn</a>
+        <a class="btn btn--ghost" href="assets/cv-naim-noor.pdf" download="CV Naim NOOR - Stage Supply Chain.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Télécharger mon CV</a>
+        <button class="btn btn--ghost" type="button" id="vcard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Ajouter à mes contacts</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
 
-  // Compteurs animés
-  const animateCounter = (el) => {
-    const targetText = el.dataset.count;
-    const targetNum = parseFloat(targetText.replace(/[^\d.-]/g, ''));
-    if (isNaN(targetNum)) return;
-    const prefix = el.dataset.prefix || '';
-    const suffix = el.dataset.suffix || '';
-    const duration = parseInt(el.dataset.duration, 10) || 1400;
-    const start = performance.now();
-    const decimals = (targetText.split('.')[1] || '').length;
-    const tick = (now) => {
-      const elapsed = now - start;
-      const progress = Math.min(elapsed / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      const value = targetNum * eased;
-      let display = decimals > 0 ? value.toFixed(decimals) : Math.round(value).toString();
-      display = display.replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
-      el.textContent = prefix + display + suffix;
-      if (progress < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  };
+<footer class="footer">
+  <div class="wrap">
+    <span>Naim Noor, 2026</span>
+    <span>« Comprendre les flux pour anticiper les enjeux. »</span>
+  </div>
+</footer>
 
-  const counters = document.querySelectorAll('[data-count]');
-  if (counters.length) {
-    if (reduceMotion) {
-      counters.forEach(el => {
-        el.textContent = (el.dataset.prefix || '') + el.dataset.count + (el.dataset.suffix || '');
-      });
-    } else {
-      const counterObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            animateCounter(entry.target);
-            counterObserver.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.6 });
-      counters.forEach(el => counterObserver.observe(el));
-    }
-  }
-
-  // Smooth scroll
-  document.querySelectorAll('a[href^="#"]').forEach(link => {
-    link.addEventListener('click', (e) => {
-      const href = link.getAttribute('href');
-      if (href.length <= 1) return;
-      const target = document.querySelector(href);
-      if (!target) return;
-      e.preventDefault();
-      const top = target.getBoundingClientRect().top + window.scrollY - 72;
-      window.scrollTo({ top, behavior: reduceMotion ? 'auto' : 'smooth' });
-    });
-  });
-
-  // Année footer
-  const yearEl = document.querySelector('[data-year]');
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
-
-})();
-</script>
+<div class="dock" id="dock" aria-label="Actions rapides">
+  <a class="btn btn--primary" href="assets/cv-naim-noor.pdf" download="CV Naim NOOR - Stage Supply Chain.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>CV</a>
+  <a class="btn btn--ghost" href="tel:+33614507566"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+  <a class="btn btn--ghost" href="mailto:naimnm10@gmail.com?subject=Stage%20Supply%20Chain%202027"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+</div>
+<button class="totop" id="toTop" type="button" aria-label="Revenir en haut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js" defer></script>
 </body>
 </html>
