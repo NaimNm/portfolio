@@ -201,7 +201,7 @@
   /* Fiche contact (vCard) */
   var vc = document.getElementById('vcard');
   if (vc) vc.addEventListener('click', function () {
-    var card = ['BEGIN:VCARD', 'VERSION:3.0', 'N:Noor;Naim;;;', 'FN:Naim Noor', (EN ? 'TITLE:Master\'s student in Supply Chain, ESCE' : 'TITLE:Étudiant en Master 2 Supply Chain, ESCE'), 'TEL;TYPE=CELL:+33614507566', 'EMAIL:naimnm10@gmail.com', 'URL:https://www.linkedin.com/in/na%C3%AFm-noor-m-455414230/', (EN ? 'NOTE:6-month supply chain internship, starting between January and March 2027' : 'NOTE:Stage de fin d\'études Supply Chain, 6 mois, début entre janvier et mars 2027'), 'END:VCARD'].join('\r\n');
+    var card = ['BEGIN:VCARD', 'VERSION:3.0', 'N:Noor;Naim;;;', 'FN:Naim Noor', (EN ? 'TITLE:Grande École programme (PGE) student, Supply Chain major, ESCE' : 'TITLE:Étudiant en Programme Grande École (PGE), spécialisation Supply Chain, ESCE'), 'TEL;TYPE=CELL:+33614507566', 'EMAIL:naimnm10@gmail.com', 'URL:https://www.linkedin.com/in/naim-noor/', (EN ? 'NOTE:6-month supply chain internship, starting between January and March 2027' : 'NOTE:Stage de fin d\'études Supply Chain, 6 mois, début entre janvier et mars 2027'), 'END:VCARD'].join('\r\n');
     var blob = new Blob([card], { type: 'text/vcard' });
     var a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
